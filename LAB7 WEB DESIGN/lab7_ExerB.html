@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmashUMT Badminton Club Membership</title>
+    <!-- Link to external CSS and Font Awesome for social icons -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <!-- 2. Fixed Vertical Side Navigation -->
+    <nav class="side-nav" aria-label="Primary Navigation">
+        <a href="#banner">Home</a>
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Container (offset from fixed sidebar) -->
+    <main class="main-content">
+
+        <!-- 1. Transparent Image Text Banner -->
+        <section id="banner" class="banner">
+            <img src="badminton-banner.jpg" alt="Badminton shuttlecock and racket on court">
+            <div class="banner-overlay">
+                <h1>SmashUMT Badminton Club</h1>
+                <p>Precision, Speed &amp; Court Spirit &bull; Campus Badminton Community</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="card-section">
+            <h2>About SmashUMT</h2>
+            <p>
+                SmashUMT is the official student badminton community welcoming players of all skill levels,
+                from casual beginners learning footwork and basic grips to competitive varsity shuttlers preparing
+                for inter-varsity tournaments. Join our weekly court sessions, friendly sparring matches, and coaching clinics.
+            </p>
+        </section>
+
+        <!-- 3. Coach Profile Card Section -->
+        <section id="coach" class="card-section">
+            <h2>Meet Your Head Coach</h2>
+            <div class="profile-card">
+                <img src="coach-badminton.jpg" alt="Coach Amirul Hafiz" class="coach-image">
+                <h3 class="coach-name">Coach LEE ZII JIA</h3>
+                <p class="coach-title">six BWF World Tour titles</p>
+                <p class="coach-desc">
+                    Malaysian men's singles badminton player known for his powerful smash—especially his backhand smash—speed, and agility.
+                </p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa fa-linkedin"></i></a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa fa-youtube-play"></i></a>
+                </div>
+                <a href="#join" class="contact-btn">Contact</a>
+            </div>
+        </section>
+
+        <!-- 4 & 5. Join Section: Progress Bar + Form on Image -->
+        <section id="join" class="join-section">
+            <h2>Join SmashUMT Today</h2>
+
+            <!-- 5. Progress Bar Above the Form -->
+            <div class="progress-wrapper">
+                <div class="progress-container">
+                    <div class="progress-bar" id="form-progress">0%</div>
+                </div>
+                <p id="progress-message" class="progress-msg" aria-live="polite"></p>
+            </div>
+
+            <!-- 4. Sign-Up Form Placed Over Background Image -->
+            <div class="form-image-container">
+                <img src="court-bg.jpg" alt="Indoor badminton court background">
+                <div class="form-overlay">
+                    <h3>Player Registration</h3>
+                    <form id="membership-form" action="#" method="post">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" class="track-field" placeholder="Enter your full name" required>
+
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" class="track-field" placeholder="student@ocean.umt.edu.my" required>
+
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" class="track-field" placeholder="e.g. 012-3456789" required>
+
+                        <label for="activity">Preferred Activity</label>
+                        <select id="activity" name="activity" class="track-field" required>
+                            <option value="">-- Select a Session --</option>
+                            <option value="singles">Singles Footwork &amp; Stamina Clinic</option>
+                            <option value="doubles">Doubles Rotation &amp; Net Control</option>
+                            <option value="social">Friday Night Social Sparring</option>
+                            <option value="varsity">Tournament Squad Tryouts</option>
+                        </select>
+
+                        <button type="submit" class="submit-btn">Register Now</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Link to external JavaScript -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>

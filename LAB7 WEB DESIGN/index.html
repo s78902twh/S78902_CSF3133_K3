@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue Horizon - Ocean Conservation &amp; Marine Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <!-- 3. Side Navigation -->
+  <nav class="side-nav">
+    <a href="#hero">Ocean Home</a>
+    <a href="#profile">Marine Lead</a>
+    <a href="#gallery">Reef Gallery</a>
+    <a href="#cleanup">Cleanup Goal</a>
+    <a href="#faq">Ocean FAQ</a>
+    <a href="#portal">Diver Login</a>
+  </nav>
+
+  <main class="main-content">
+
+    <!-- 1. Transparent Image Text -->
+    <section id="hero" class="hero-section">
+      <img src="ocean-hero.jpg" alt="Deep Blue Ocean Waves">
+      <div class="overlay-text">
+        <h1>Explore &amp; Protect Our Blue Planet</h1>
+        <p>Coral Reef Restoration &bull; Marine Wildlife Protection &bull; Clean Coasts</p>
+      </div>
+    </section>
+
+    <!-- 5. Profile Card -->
+    <section id="profile" class="card-section">
+      <h2>Marine Expedition Lead</h2>
+      <div class="profile-card">
+        <img src="marine-avatar.jpg" alt="Marine Explorer" class="profile-image">
+        <h3 class="profile-name">Wafa Hanani</h3>
+        <p class="profile-title">Marine Conservation Advocate</p>
+        <p class="profile-education">South China Sea &amp; Terengganu Reef Initiative</p>
+        <div class="social-links">
+          <a href="#" aria-label="Website"><i class="fa fa-globe"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa fa-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+        </div>
+        <a href="#portal" class="contact-btn">Join Expedition</a>
+      </div>
+    </section>
+
+    <!-- 4. Automatic Slideshow -->
+    <section id="gallery" class="card-section">
+      <h2>Underwater Life Showcase</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="coral-reef.jpg" alt="Vibrant Coral Reef">
+          <div class="caption">Coral Gardens: Protecting fragile tropical reef ecosystems</div>
+        </div>
+        <div class="slide fade">
+          <img src="sea-turtle.jpg" alt="Green Sea Turtle">
+          <div class="caption">Sea Turtle Sanctuary: Safe nesting beaches &amp; clean waters</div>
+        </div>
+        <div class="slide fade">
+          <img src="deep-ocean.jpg" alt="Deep Blue Pelagic Zone">
+          <div class="caption">Deep Blue Horizon: Preserving open-ocean marine biodiversity</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Progress Bar -->
+    <section id="cleanup" class="card-section">
+      <h2>2026 Coastal Cleanup Milestone</h2>
+      <p>Click below to log volunteer beach cleanup progress toward our 100% target:</p>
+      <div class="progress-container">
+        <div class="progress-bar" id="progress-bar">0%</div>
+      </div>
+      <div class="progress-controls">
+        <button id="increase-progress" class="btn-primary">Log Cleanup (+20%)</button>
+        <button id="reset-progress" class="btn-secondary">Reset</button>
+      </div>
+    </section>
+
+    <!-- 7. Collapsible Section -->
+    <section id="faq" class="card-section">
+      <h2>Ocean Conservation FAQ</h2>
+
+      <button class="collapsible">Why are coral reefs important to ocean health?</button>
+      <div class="collapsible-content">
+        <p>Coral reefs support roughly 25% of all marine species, protect coastlines from storm surges and erosion, and sustain local fishing and eco-tourism communities.</p>
+      </div>
+
+      <button class="collapsible">How can students help protect marine life?</button>
+      <div class="collapsible-content">
+        <p>Reducing single-use plastics, participating in coastal cleanups, using reef-safe sunscreen, and supporting turtle hatchery conservation programs all make a direct impact.</p>
+      </div>
+    </section>
+
+    <!-- 2. Form on Image -->
+    <section id="portal" class="form-image-section">
+      <img src="ocean-login.jpg" alt="Underwater Sunbeams">
+      <div class="form-container">
+        <h2>Volunteer &amp; Diver Portal</h2>
+        <form action="#" method="post">
+          <label for="email">Volunteer Email</label>
+          <input type="email" id="email" name="email" placeholder="diver@bluehorizon.org" required>
+
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter Password" required>
+
+          <button type="submit" class="btn-submit">Dive In</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
