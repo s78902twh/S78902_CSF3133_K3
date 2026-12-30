@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap 5 Lab Module 8 Complete Example</title>
+
+  <!-- Bootstrap 5.3.0 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  >
+
+  <!-- Optional Theme Override (from Section 8.7) -->
+  <style>
+    :root {
+      --bs-primary: #ff5722; /* Custom orange primary color */
+      --bs-primary-rgb: 255, 87, 34;
+    }
+    .btn-primary {
+      --bs-btn-bg: #ff5722;
+      --bs-btn-border-color: #ff5722;
+      --bs-btn-hover-bg: #e64a19;
+      --bs-btn-hover-border-color: #e64a19;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">My Website</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Inline Search Form -->
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-light" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (Bootstrap 5 replacement for .jumbotron) -->
+  <header class="bg-primary text-white text-center py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Welcome to My Website</h1>
+      <p class="lead mb-0">Professional IT consulting services</p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container my-5">
+
+    <!-- About & Responsive Image Section (2-Column Grid) -->
+    <section id="about" class="row align-items-center mb-5">
+      <div class="col-md-6">
+        <h2>About Us</h2>
+        <p class="lh-lg">
+          We are a startup dedicated to providing innovative IT consulting solutions
+          to businesses worldwide.
+        </p>
+      </div>
+      <div class="col-md-6">
+        <img
+          src="https://via.placeholder.com/600x350"
+          class="img-fluid rounded"
+          alt="Example responsive image"
+        >
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="mb-5">
+      <h2>Our Services</h2>
+      <ul class="list-unstyled">
+        <li>&#8226; IT Strategy and Planning</li>
+        <li>&#8226; Cloud Computing</li>
+        <li>&#8226; Cybersecurity Consulting</li>
+        <li>&#8226; Software Development</li>
+      </ul>
+    </section>
+
+    <!-- Contact Form Section (Covers Section 8.6 Controls) -->
+    <section id="contact">
+      <h2 class="mb-3">Contact Us</h2>
+      <form>
+        <!-- Input Group -->
+        <div class="input-group mb-3">
+          <span class="input-group-text" id="basic-addon1">@</span>
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Username"
+            aria-label="Username"
+            aria-describedby="basic-addon1"
+          >
+        </div>
+
+        <!-- Floating Label -->
+        <div class="form-floating mb-3">
+          <input
+            type="email"
+            class="form-control"
+            id="floatingInput"
+            placeholder="name@example.com"
+          >
+          <label for="floatingInput">Email address</label>
+        </div>
+
+        <!-- Select Menu -->
+        <div class="mb-3">
+          <label for="exampleSelect" class="form-label">Select Service</label>
+          <select class="form-select" id="exampleSelect">
+            <option selected>IT Strategy and Planning</option>
+            <option>Cloud Computing</option>
+            <option>Cybersecurity Consulting</option>
+            <option>Software Development</option>
+          </select>
+        </div>
+
+        <!-- Textarea -->
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <textarea class="form-control" id="message" rows="3" placeholder="Your message"></textarea>
+        </div>
+
+        <!-- Validation Examples -->
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="validationValid" class="form-label">Valid Field</label>
+            <input type="text" class="form-control is-valid" id="validationValid" value="Correct Input">
+            <div class="valid-feedback">Looks good!</div>
+          </div>
+          <div class="col-md-6">
+            <label for="validationInvalid" class="form-label">Password</label>
+            <input type="password" class="form-control is-invalid" id="validationInvalid">
+            <div class="invalid-feedback">Please choose a stronger password.</div>
+          </div>
+        </div>
+
+        <!-- Disabled & Readonly -->
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <input type="text" class="form-control" placeholder="Disabled input" disabled>
+          </div>
+          <div class="col-md-6">
+            <input type="text" class="form-control" value="Readonly input" readonly>
+          </div>
+        </div>
+
+        <!-- Checkboxes & Radios -->
+        <div class="mb-3">
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="exampleCheck">
+            <label class="form-check-label" for="exampleCheck">Remember me</label>
+          </div>
+          <div class="form-check mt-2">
+            <input class="form-check-input" type="radio" name="exampleRadios" id="radio1" value="option1" checked>
+            <label class="form-check-label" for="radio1">Option 1</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="radio" name="exampleRadios" id="radio2" value="option2">
+            <label class="form-check-label" for="radio2">Option 2</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center mt-5 bg-dark text-white py-3">
+    <p class="mb-0">&copy; 2026 FutureTech Solutions. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap 5.3.0 JS Bundle (includes Popper; no jQuery needed) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
